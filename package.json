@@ -1,0 +1,7 @@
+{
+  "name": "esbuild-4297",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^7.1.9"
+  }
+}
